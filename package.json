@@ -1,0 +1,20 @@
+{
+  "name": "harness-agent",
+  "version": "1.0.0",
+  "description": "Minimal browser harness agent demo — GPT + Playwright tool loop",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts",
+    "install:browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "openai": "^4.104.0",
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
