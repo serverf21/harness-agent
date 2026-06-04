@@ -361,6 +361,14 @@ maxMessagesGuardrail({ charThreshold: 500 })
 | `npm start` | Run the harness agent |
 | `npm run install:browsers` | Install Playwright Chromium binary |
 
+
+
+<img width="772" height="654" alt="image" src="https://github.com/user-attachments/assets/9c6248b4-c35f-40ff-8a7e-57d1f1dcfac6" />
+
+<img width="772" height="654" alt="image" src="https://github.com/user-attachments/assets/b35e7328-98dc-44b3-b88f-997cdf6cf353" />
+
+
+
 ---
 
 ## License
